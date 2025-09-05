@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archana'z Mahila Gruhudyog - Homemade Flavors, Direct to You!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-leaf"></i>
+                <span class="company-name">Archana'z Mahila Gruhudyog</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="brand-name">Archana'z Mahila Gruhudyog</span>
+                        <span class="tagline">Homemade Flavors, Direct to You!</span>
+                    </h1>
+                    <p class="hero-description">
+                        Experience the authentic taste of traditional homemade pickles, crispy papads, and delicious preserves made with love and the finest ingredients.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn btn-primary">Shop Now</a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <div class="floating-element element-1">🥒</div>
+                        <div class="floating-element element-2">🌶️</div>
+                        <div class="floating-element element-3">🥖</div>
+                        <div class="floating-element element-4">🍯</div>
+                        <div class="hero-img-placeholder">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="shape-fill"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="shape-fill"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Premium Products</h2>
+                <p class="section-subtitle">Handcrafted with traditional recipes and natural ingredients</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-pepper-hot"></i>
+                        </div>
+                        <div class="product-badge">Bestseller</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mango Pickle</h3>
+                        <p class="product-description">Traditional homemade mango pickle with aromatic spices</p>
+                        <div class="product-price">₹299</div>
+                        <button class="order-btn" onclick="orderProduct('Mango Pickle', '₹299')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-cookie"></i>
+                        </div>
+                        <div class="product-badge">Popular</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Crispy Papads</h3>
+                        <p class="product-description">Hand-rolled papads made from premium lentils</p>
+                        <div class="product-price">₹149</div>
+                        <button class="order-btn" onclick="orderProduct('Crispy Papads', '₹149')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-lemon"></i>
+                        </div>
+                        <div class="product-badge">New</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Lemon Pickle</h3>
+                        <p class="product-description">Tangy and spicy lemon pickle with authentic flavors</p>
+                        <div class="product-price">₹249</div>
+                        <button class="order-btn" onclick="orderProduct('Lemon Pickle', '₹249')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="product-badge">Organic</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mixed Vegetable Pickle</h3>
+                        <p class="product-description">A delightful mix of seasonal vegetables in aromatic spices</p>
+                        <div class="product-price">₹329</div>
+                        <button class="order-btn" onclick="orderProduct('Mixed Vegetable Pickle', '₹329')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-jar"></i>
+                        </div>
+                        <div class="product-badge">Premium</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Garlic Pickle</h3>
+                        <p class="product-description">Robust garlic pickle with traditional spice blend</p>
+                        <div class="product-price">₹279</div>
+                        <button class="order-btn" onclick="orderProduct('Garlic Pickle', '₹279')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder">
+                            <i class="fas fa-bread-slice"></i>
+                        </div>
+                        <div class="product-badge">Handmade</div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Masala Papads</h3>
+                        <p class="product-description">Spiced papads with traditional masala flavoring</p>
+                        <div class="product-price">₹179</div>
+                        <button class="order-btn" onclick="orderProduct('Masala Papads', '₹179')">
+                            <i class="fab fa-whatsapp"></i> Order Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Archana'z Mahila Gruhudyog</h2>
+                <p class="section-subtitle">Preserving tradition, one jar at a time</p>
+            </div>
+            
+            <div class="about-intro">
+                <p class="about-description">
+                    Welcome to Archana'z Mahila Gruhudyog, where every product tells a story of tradition, 
+                    love, and authentic flavors. Founded by Archana Kolhe with the vision of bringing 
+                    homemade goodness directly to your table, we specialize in crafting traditional 
+                    pickles, papads, and preserves using time-honored recipes passed down through generations.
+                </p>
+                <p class="about-description">
+                    Our journey began in Archana's small kitchen with a passion for preserving the 
+                    authentic taste of homemade food. Today, we continue to maintain the same dedication 
+                    to quality, using only the finest ingredients and traditional methods to create 
+                    products that remind you of home.
+                </p>
+            </div>
+
+            <div class="team-section">
+                <!-- Founder Section -->
+                <div class="team-member founder-member">
+                    <div class="member-content">
+                        <div class="member-info">
+                            <h3 class="member-title">Our Founder</h3>
+                            <h4 class="member-name">Archana Kolhe</h4>
+                            <p class="member-description">
+                                Archana Kolhe is the heart and soul behind Archana'z Mahila Gruhudyog. 
+                                With years of experience in traditional cooking and a deep passion for preserving 
+                                authentic flavors, Archana has built this business from her love for homemade food. 
+                                Every recipe is carefully crafted with love and represents generations of culinary wisdom.
+                            </p>
+                        </div>
+                        <div class="member-image">
+                            <div class="image-container founder-image">
+                                <img src="archana.JPG" alt="Archana Kolhe - Founder" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                <div class="profile-fallback">
+                                    <i class="fas fa-user-circle"></i>
+                                    <p>Archana Kolhe</p>
+                                    <span>Founder</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Developer Section -->
+                <div class="team-member developer-member">
+                    <div class="member-content">
+                        <div class="member-info">
+                            <h3 class="member-title">Developer</h3>
+                            <h4 class="member-name">Sahil Gite</h4>
+                            <p class="member-description">
+                                Created this modern website to showcase Archana's authentic homemade products 
+                                with seamless ordering through WhatsApp integration.
+                            </p>
+                        </div>
+                        <div class="member-image">
+                            <div class="image-container developer-image">
+                                <img src="devloper.jpg" alt="Sahil Gite - Developer" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                <div class="profile-fallback">
+                                    <i class="fas fa-code"></i>
+                                    <p>Sahil Gite</p>
+                                    <span>Developer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 9284947382</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@archanazmahilagruhudyog.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Narayangao, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>Archana'z Mahila Gruhudyog</span>
+                    </div>
+                    <p>Homemade Flavors, Direct to You!</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                      <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Archana'z Mahila Gruhudyog. All rights reserved. | Designed & Developed with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="whatsapp-float" onclick="openWhatsApp()">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
